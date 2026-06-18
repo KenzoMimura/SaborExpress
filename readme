@@ -1,0 +1,71 @@
+# 🍽️ Sabor Express
+
+Projeto desenvolvido durante meus estudos de Python com apoio dos cursos da Alura e materiais complementares.
+
+## 📖 Sobre o Projeto
+
+O **Sabor Express** é uma aplicação simples de terminal (CLI) para gerenciamento de restaurantes. O sistema permite cadastrar restaurantes, listar os estabelecimentos cadastrados e alterar seu status de ativação.
+
+Este projeto foi criado com o objetivo de praticar conceitos fundamentais da linguagem Python e entender melhor a estruturação de programas, funções, listas, dicionários e interação com o usuário pelo terminal.
+
+## 🚀 Funcionalidades
+
+* Cadastro de restaurantes
+* Listagem de restaurantes cadastrados
+* Alteração de status (Ativo/Inativo)
+* Navegação por menu interativo
+* Interface simples via terminal
+
+## 🛠️ Conceitos Praticados
+
+Durante o desenvolvimento deste projeto foram aplicados conceitos como:
+
+* Variáveis
+* Estruturas condicionais (`if`, `elif`, `else`)
+* Laços de repetição (`for`)
+* Funções
+* Listas e dicionários
+* Tratamento de exceções (`try` / `except`)
+* Organização e modularização de código
+* Entrada e saída de dados pelo terminal
+
+## 📚 Objetivo de Aprendizado
+
+Este é um dos meus primeiros projetos em Python e faz parte da minha jornada de aprendizado em programação. O foco principal não é criar um sistema completo, mas consolidar conhecimentos fundamentais e evoluir gradualmente através de melhorias e novas funcionalidades.
+
+## 🔮 Próximos Passos
+
+Pretendo implementar futuramente:
+
+* Persistência de dados em arquivos
+* Busca de restaurantes
+* Exclusão de registros
+* Edição de informações cadastradas
+* Interface gráfica
+* Integração com banco de dados
+
+## ▶️ Como Executar
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/seu-usuario/sabor-express.git
+```
+
+2. Acesse a pasta do projeto:
+
+```bash
+cd sabor-express
+```
+
+3. Execute o programa:
+
+```bash
+python app.py
+```
+
+## 👨‍💻 Autor
+
+Kenzo Hiro
+
+Estudante de Tecnologia e Desenvolvimento de Software, utilizando projetos práticos para desenvolver experiência com programação e construir meu portfólio.
