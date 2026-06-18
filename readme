@@ -33,17 +33,6 @@ Durante o desenvolvimento deste projeto foram aplicados conceitos como:
 
 Este é um dos meus primeiros projetos em Python e faz parte da minha jornada de aprendizado em programação. O foco principal não é criar um sistema completo, mas consolidar conhecimentos fundamentais e evoluir gradualmente através de melhorias e novas funcionalidades.
 
-## 🔮 Próximos Passos
-
-Pretendo implementar futuramente:
-
-* Persistência de dados em arquivos
-* Busca de restaurantes
-* Exclusão de registros
-* Edição de informações cadastradas
-* Interface gráfica
-* Integração com banco de dados
-
 ## ▶️ Como Executar
 
 1. Clone este repositório:
@@ -58,7 +47,7 @@ git clone https://github.com/seu-usuario/sabor-express.git
 cd sabor-express
 ```
 
-3. Execute o programa:
+3. Execute:
 
 ```bash
 python app.py
@@ -66,6 +55,6 @@ python app.py
 
 ## 👨‍💻 Autor
 
-Kenzo Hiro
+Kenzo Hiro (EU!!)
 
-Estudante de Tecnologia e Desenvolvimento de Software, utilizando projetos práticos para desenvolver experiência com programação e construir meu portfólio.
+Sou estudante de Análise e Desenvolvimento de Sistemas na FIAP e estou dedicando um tempinho do meu dia para estudar por fora e tentar criar projetos afim de ter um portfólio e (ESPERO MUITO) conseguir a tão sonhada vaga de estágio com meu currículo, obrigado pela atenção!!
