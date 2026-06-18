@@ -9,6 +9,7 @@ restaurantes = [{"nome": "Pizzaria do Zé", "categoria": "Pizzaria", "ativo": Tr
 
 
 def exibir_nome_do_programa():
+    '''Essa função é responsável por exibir o nome do programa de forma estilizada, utilizando caracteres ASCII para criar um design visualmente atraente. O nome do programa é "Gerenciador de Restaurantes" e é exibido em letras maiúsculas com um estilo de arte ASCII.'''
     print('''
 
 ░██████╗░█████╗░██████╗░░█████╗░██████╗░  ███████╗██╗░░██╗██████╗░██████╗░███████╗░██████╗░██████╗
@@ -20,27 +21,36 @@ def exibir_nome_do_programa():
       ''')
 
 def exibir_menu():
+    ''' Essa função é responsável por exibir o menu principal do programa, apresentando as opções disponíveis para o usuário. O menu é exibido com uma formatação clara e organizada para facilitar a leitura.'''
     print('1. Cadastrar um Restaurante')
     print('2. Listar Restaurantes Cadastrados')
     print('3. Alterar Status do Restaurante')
     print('4. Sair\n')
 
 def finalizar_app():
+    ''' Essa função é responsável por exibir uma mensagem de saída do programa e finalizar a execução. Ela chama a função exibir_subtitulo para mostrar a mensagem formatada antes de encerrar o programa.'''
     exibir_subtitulo('Saindo do programa...')
 
 def voltar_ao_menu():
+    '''Essa função é responsável por pausar a execução do programa, aguardando o usuário pressionar a tecla Enter para voltar ao menu principal.'''
     input('\nPressione Enter para voltar ao menu...')
     main()
 
 def opcao_invalida():
+    '''Essa função é responsável por exibir uma mensagem de opção inválida e chamar a função voltar_ao_menu para retornar ao menu principal.'''
     print('Opção inválida, tente novamente.\n')
     voltar_ao_menu()
 
 def exibir_subtitulo(texto):
+    ''' Essa função é responsável por exibir um subtítulo formatado, limpando a tela antes de exibir o texto. O subtítulo é exibido com linhas acima e abaixo do texto para destacá-lo.'''
     os.system('cls' if os.name == 'nt' else 'clear')
-    print(texto + '\n')
+    linha = '-' * (len(texto))
+    print(linha)
+    print(texto)
+    print(linha + '\n')
 
 def cadastrar_restaurante():
+    ''' Essa função é responsável por cadastrar um novo restaurante, solicitando o nome e a categoria do restaurante ao usuário. O restaurante é adicionado à lista de restaurantes com o status "ativo" definido como False.'''
     exibir_subtitulo('Cadastrar Restaurante')
     nome_do_restaurante = input('Digite o nome do restaurante a ser cadastrado: ')
     categoria = input(f'Digite a categoria do restaurante {nome_do_restaurante}: ')
@@ -51,16 +61,18 @@ def cadastrar_restaurante():
     voltar_ao_menu()
 
 def listar_restaurantes():
+    ''' Essa função é responsável por listar todos os restaurantes cadastrados, exibindo o nome, a categoria e o status de cada restaurante.'''
     exibir_subtitulo('Listar Restaurantes')
     for restaurante in restaurantes:
         nome_restaurante = restaurante['nome']
         categoria = restaurante['categoria']
         ativo = restaurante['ativo']
-        print(f'- {nome_restaurante} | Categoria: {categoria} | Ativo: {"Sim" if ativo else "Não"}')
+        print(f'- {nome_restaurante.ljust(25)} | Categoria: {categoria.ljust(25)} | Ativo: {"Sim" if ativo else "Não"}')
     print('')
     voltar_ao_menu()
 
 def alterar_status_restaurante():
+    ''' Essa função é responsável por alterar o status de um restaurante, solicitando o nome do restaurante ao usuário. O status é invertido (ativo para inativo e vice-versa).'''
     exibir_subtitulo('Alterar status do restaurante')
     nome_do_restaurante = input('Digite o nome do restaurante que deseja alterar o status: ')
     restaurante_encontrado = False
@@ -79,6 +91,7 @@ def alterar_status_restaurante():
     voltar_ao_menu()
 
 def escolher_opcao():
+    ''' Essa função é responsável por solicitar ao usuário que escolha uma opção do menu, validando a entrada e chamando a função correspondente à opção escolhida. Se a opção for inválida, a função opcao_invalida é chamada para exibir uma mensagem de erro e retornar ao menu.'''
     try:
         opcao_escolhida = int(input('Escolha uma opção: '))
         print(f'Você escolheu a opção {opcao_escolhida}')
@@ -97,6 +110,7 @@ def escolher_opcao():
         opcao_invalida()
 
 def main():
+    '''Essa função é a função principal do programa, responsável por iniciar a execução do aplicativo. Ela limpa a tela, exibe o nome do programa, o menu e solicita ao usuário que escolha uma opção para interagir com o sistema de gerenciamento de restaurantes.'''
     os.system('cls' if os.name == 'nt' else 'clear')
     exibir_nome_do_programa()
     exibir_menu()
